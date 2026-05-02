@@ -1,0 +1,5 @@
+META-INF\maven\com.klef.fsad\shipment-hql-demo\pom.xml
+com\klef\fsad\exam\ShipmentHqlDemoApplication.class
+com\klef\fsad\exam\ClientDemo.class
+META-INF\maven\com.klef.fsad\shipment-hql-demo\pom.properties
+com\klef\fsad\exam\Shipment.class
